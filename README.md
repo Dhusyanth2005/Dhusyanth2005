@@ -2,7 +2,7 @@
   <img width="100%" src="./hero_banner.svg" alt="Dhusyanth S - Software Developer"/>
 </div>
 
-# Hi, I'm Dhusyanth S 👋
+<img src="./typing_header.svg" alt="Hi, I'm Dhusyanth"/>
 
 **Software Developer** | Information Technology Student
 
