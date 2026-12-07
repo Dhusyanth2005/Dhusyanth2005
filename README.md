@@ -1,3 +1,7 @@
+<div align="center">
+  <img width="100%" src="./hero_banner.svg" alt="Dhusyanth S - Software Developer"/>
+</div>
+
 # Hi, I'm Dhusyanth S 👋
 
 **Software Developer** | Information Technology Student
@@ -6,7 +10,7 @@ I build scalable, user-friendly applications and enjoy turning ideas into workin
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/dhusyanth-s)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sdhusyanth20@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/Dhusyanth2005)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/Dhusyanth20/)
 
 ---
 
@@ -67,7 +71,7 @@ const dhusyanth = {
 
 ## Certification
 
-![AWS Cloud Practitioner](https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+[![AWS Cloud Practitioner](https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-FF9900?style=flat-square&logo=amazonaws&logoColor=white)](https://www.credly.com/badges/604c6298-676f-4499-8244-a37d3826666e)
 
 ---
 
