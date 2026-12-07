@@ -1,22 +1,28 @@
 # Hi, I'm Dhusyanth S 👋
 
-**Full Stack Developer** | MERN Stack | Information Technology Student
+**Software Developer** | Information Technology Student
 
-I build scalable, user-friendly web applications and enjoy turning ideas into working products. I'm open to full-time opportunities and freelance projects.
+I build scalable, user-friendly applications and enjoy turning ideas into working products. Open to full-time opportunities and freelance projects.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/dhusyanth-s)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:dhusyanth.s2023it@sece.ac.in)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sdhusyanth20@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/Dhusyanth2005)
-[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/dhusyanth)
 
 ---
 
 ## About Me
 
-- 💻 Full stack developer focused on building MERN applications end to end
-- 🎨 Comfortable across the stack, from UI design in Figma to backend APIs and databases
-- 🧩 Regular problem solver on LeetCode, CodeChef and SkillRack
-- 🤝 Available for freelance work and new opportunities
+```javascript
+const dhusyanth = {
+  name: "Dhusyanth S",
+  role: "Software Developer",
+  education: "B.Tech Information Technology",
+  focus: ["Web Applications", "Desktop Apps", "Cloud"],
+  currentlyLearning: ["System Design", "AWS"],
+  openTo: ["Full-time Roles", "Internships", "Freelance Projects"],
+  contact: "sdhusyanth20@gmail.com",
+};
+```
 
 ---
 
@@ -25,10 +31,12 @@ I build scalable, user-friendly web applications and enjoy turning ideas into wo
 **Languages:** 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
 **Frontend:** 
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -44,6 +52,10 @@ I build scalable, user-friendly web applications and enjoy turning ideas into wo
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
+**Desktop:** 
+![Electron.js](https://img.shields.io/badge/Electron.js-47848F?style=flat-square&logo=electron&logoColor=white)
+![Win32 API](https://img.shields.io/badge/Win32_API-0078D4?style=flat-square&logo=windows11&logoColor=white)
+
 **Tools:** 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
@@ -53,15 +65,20 @@ I build scalable, user-friendly web applications and enjoy turning ideas into wo
 
 ---
 
-## Certifications
+## Certification
 
-- Complete Full-Stack Web Development: Udemy
-- Web & Mobile Designer (Figma): Udemy
-- SQL (Basic & Intermediate): HackerRank
+![AWS Cloud Practitioner](https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 
 ---
 
-## Get in Touch
+<div align="center">
 
-- 💼 LinkedIn: [linkedin.com/in/dhusyanth-s](https://linkedin.com/in/dhusyanth-s)
-- 📧 Email: [dhusyanth.s2023it@sece.ac.in](mailto:dhusyanth.s2023it@sece.ac.in)
+<sub>Thanks for visiting my profile. Let's build something great together.</sub>
+
+<br/>
+
+<a href="https://linkedin.com/in/dhusyanth-s"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d3b22,50:0a2e1a,100:020c07&height=100&section=footer"/>
+
+</div>
