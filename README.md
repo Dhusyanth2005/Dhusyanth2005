@@ -6,7 +6,7 @@
 
 **Software Developer** | Information Technology Student
 
-I build scalable, user-friendly applications and enjoy turning ideas into working products. Open to full-time opportunities and freelance projects.
+I'm a Software Developer passionate about building scalable applications and solving real-world problems through technology. I enjoy turning ideas into impactful products, exploring emerging technologies, and continuously improving my engineering skills.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/dhusyanth-s)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sdhusyanth20@gmail.com)
@@ -17,15 +17,17 @@ I build scalable, user-friendly applications and enjoy turning ideas into workin
 ## About Me
 
 ```javascript
+
 const dhusyanth = {
   name: "Dhusyanth S",
   role: "Software Developer",
-  education: "B.Tech Information Technology",
-  focus: ["Web Applications", "Desktop Apps", "Cloud"],
-  currentlyLearning: ["System Design", "AWS"],
-  openTo: ["Full-time Roles", "Internships", "Freelance Projects"],
+  education: "B.Tech in Information Technology",
+  focus: ["Full-Stack Development", "Web", "Mobile", "Desktop", "Cloud"],
+  currentlyLearning: ["AWS", "DevOps", "Generative AI"],
+  openTo: ["Full-time Opportunities", "Internships", "Freelance Projects", "Collaborations"],
   contact: "sdhusyanth20@gmail.com",
 };
+
 ```
 
 ---
