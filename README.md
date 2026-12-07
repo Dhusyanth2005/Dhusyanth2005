@@ -1,216 +1,67 @@
-<div align="center">
+# Hi, I'm Dhusyanth S 👋
 
-<!-- ╔══════════════════════════════════════╗ -->
-<!--       HERO BANNER — custom SVG         -->
-<!-- ╚══════════════════════════════════════╝ -->
-<img width="100%" src="./hero_banner.svg" alt="Dhusyanth S — Full Stack Developer"/>
+**Full Stack Developer** | MERN Stack | Information Technology Student
 
-<!-- connector -->
-<img width="100%" src="./connector.svg" alt=""/>
+I build scalable, user-friendly web applications and enjoy turning ideas into working products. I'm open to full-time opportunities and freelance projects.
 
-<!-- TYPING ANIMATION -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=39D353&center=true&vCenter=true&width=650&lines=Building+scalable+MERN+applications+%F0%9F%9A%80;Turning+ideas+into+live+products+%E2%9C%A8;Open+to+exciting+opportunities+%F0%9F%8C%9F;Available+for+Freelance+Projects+%F0%9F%92%BC" alt="Typing SVG"/>
-</a>
-
-<br/><br/>
-
-<!-- SOCIAL BADGES -->
-<a href="https://linkedin.com/in/dhusyanth-s" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://github.com/Dhusyanth2005" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://leetcode.com/Dhusyanth2005" target="_blank">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-&nbsp;
-<a href="https://www.codechef.com/users/dhusyanth" target="_blank">
-  <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-</a>
-&nbsp;
-<a href="mailto:dhusyanth.s2023it@sece.ac.in" target="_blank">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<!-- PROFILE VIEWS -->
-![Profile Views](https://komarev.com/ghpvc/?username=Dhusyanth2005&color=39d353&style=for-the-badge&label=PROFILE+VIEWS)
-
-<!-- bottom divider -->
-<img width="100%" src="./divider_badges.svg" alt=""/>
-
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/dhusyanth-s)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:dhusyanth.s2023it@sece.ac.in)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/Dhusyanth2005)
+[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/dhusyanth)
 
 ---
 
-## ◈ Who Am I
-<div align="center">
-  <img src="./who_am_i.svg" width="100%" alt="Who Am I — Dhusyanth S"/>
-</div>
+## About Me
+
+- 💻 Full stack developer focused on building MERN applications end to end
+- 🎨 Comfortable across the stack, from UI design in Figma to backend APIs and databases
+- 🧩 Regular problem solver on LeetCode, CodeChef and SkillRack
+- 🤝 Available for freelance work and new opportunities
 
 ---
 
-## ◈ Tech Arsenal
+## Tech Stack
 
-<div align="center">
+**Languages:** 
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
-### ⚡ Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+**Frontend:** 
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black)
 
-### 🎨 Frontend
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+**Backend & Databases:** 
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-### 🔧 Backend & Database
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### 🛠 Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-</div>
+**Tools:** 
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ---
 
- 
-<div align="center">
-  <img src="./featured_projects.svg" width="100%" alt="Featured Projects"/>
-</div>
----
+## Certifications
 
-<div align="center">
- 
-<img src="./metrics_header.svg" width="100%" alt=""/>
- 
-<img src="./metrics_top_frame.svg" width="100%" alt=""/>
- 
-<img width="46.4%" src="https://github-readme-stats.vercel.app/api?username=Dhusyanth2005&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=c9d1d9&ring_color=39d353" />
-<img width="46.4%" src="https://github-readme-streak-stats.herokuapp.com/?user=Dhusyanth2005&theme=tokyonight&hide_border=true&background=0d1117&stroke=39d353&ring=39d353&fire=00ff7f&currStreakLabel=39d353&sideLabels=39d353&dates=c9d1d9" />
- 
-<img src="./metrics_bottom_frame.svg" width="100%" alt=""/>
- 
-<img src="./metrics_langs_top.svg" width="100%" alt=""/>
- 
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dhusyanth2005&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&langs_count=8" />
- 
-<img src="./metrics_langs_bottom.svg" width="100%" alt=""/>
- 
-</div>
-
-
+- Complete Full-Stack Web Development: Udemy
+- Web & Mobile Designer (Figma): Udemy
+- SQL (Basic & Intermediate): HackerRank
 
 ---
 
-## ◈ Coding Battlefield
+## Get in Touch
 
-<div align="center">
-
-<table>
-<tr>
-<td align="center">
-  <a href="https://leetcode.com/Dhusyanth2005">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /><br/>
-    <b>300+ Problems</b><br/>
-    <sub>Max Rating: 1747</sub>
-  </a>
-</td>
-<td align="center">
-  <a href="https://www.codechef.com/users/dhusyanth">
-    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" /><br/>
-    <b>100+ Problems</b><br/>
-    <sub>Max Rating: 941</sub>
-  </a>
-</td>
-<td align="center">
-  <img src="https://img.shields.io/badge/SkillRack-1A73E8?style=for-the-badge&logo=skillshare&logoColor=white" /><br/>
-  <b>200+ Problems</b><br/>
-  <sub>Active Solver</sub>
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-## ◈ Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Dhusyanth2005&bg_color=0d1117&color=39d353&line=39d353&point=00ff7f&area=true&hide_border=true" width="95%" />
-
-</div>
-
----
-
-## ◈ Achievements & Honors
-
-<div align="center">
-
-| 🏆 Achievement | 🏛 Organization | 📅 Year |
-|:---|:---|:---:|
-| 🥇 **Winner** — Mini Project Expo 2K25 | Sri Eshwar College of Engineering | 2025 |
-| 🥇 **Winner** — Project Expo *(₹2,000 Cash Prize)* | Sri Ramakrishna Institute of Technology | 2025 |
-| 🥇 **Winner** — ZeroDay 24-Hour Startup Hackathon *(₹3,000 Cash Prize)* | Inter-Department Level | 2025 |
-
-</div>
-
----
-
-## ◈ Certifications
-
-<div align="center">
-
-![Udemy](https://img.shields.io/badge/Complete_Full--Stack_Web_Development-EC5252?style=for-the-badge&logo=udemy&logoColor=white)
-![Udemy](https://img.shields.io/badge/Web_%26_Mobile_Designer_%7C_Figma-EC5252?style=for-the-badge&logo=udemy&logoColor=white)
-![HackerRank](https://img.shields.io/badge/SQL_Basic_%26_Intermediate-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)
-
-</div>
-
----
-
-## ◈ Let's Connect
-
-<div align="center">
-
-> *"I don't just write code — I architect experiences."*
-
-<br/>
-
-<a href="https://linkedin.com/in/dhusyanth-s">
-  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-&nbsp;
-<a href="mailto:dhusyanth.s2023it@sece.ac.in">
-  <img src="https://img.shields.io/badge/Drop_a_Mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-&nbsp;
-<a href="https://github.com/Dhusyanth2005">
-  <img src="https://img.shields.io/badge/View_Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d3b22,50:0a2e1a,100:020c07&height=120&section=footer&animation=fadeIn" />
-
-</div>
+- 💼 LinkedIn: [linkedin.com/in/dhusyanth-s](https://linkedin.com/in/dhusyanth-s)
+- 📧 Email: [dhusyanth.s2023it@sece.ac.in](mailto:dhusyanth.s2023it@sece.ac.in)
